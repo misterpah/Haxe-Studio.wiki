@@ -1,6 +1,6 @@
 Haxe Studio are distributed with update/patch mechanism. If this is your first install, follow these steps:
 
-1. Download Haxe Studio Core archive (zip/tar/dmg depends on your OS) from here and extract it.
+1. Download Haxe Studio Core archive (zip/tar/dmg depends on your OS) from [here](https://drive.google.com/folderview?id=0B02vc8Mmeb-hfnhVZ1FLdjNBWDF4ekt4dHVRMS1qZFc2SGhRWUVmTW5VN2dGRDBOdGRfQmM&usp=sharing#list) and extract it.
 
 2. Download Haxe Studio Patch zip from here.
 
