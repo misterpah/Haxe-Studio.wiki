@@ -18,3 +18,6 @@ Starting with version 0.5, Haxe Studio will be distributed with update/patch mec
 3. Once update is complete, close haxe-studio-update.bat.  
 
 4. Run haxe-studio.bat (.bat/.sh/.command depends on your OS)
+
+## How to use
+Read [this page](https://github.com/misterpah/Haxe-Studio/wiki/How-to-use-Haxe-Studio) on how to use Haxe Studio
