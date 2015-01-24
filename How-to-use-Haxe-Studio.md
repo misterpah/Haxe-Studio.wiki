@@ -18,3 +18,6 @@ Haxe Studio have 2 types of completion.
 * The **Haxe completion** available only for Haxe files (.HX) , and **only available after the character ``.`` (dot) and character ``(`` (round bracket)** . Press **``CTRL`` + ``SPACE``** to invoke Haxe completion.
 ![Completion](http://i.imgur.com/rHPV4yB.png)
 
+## 5. Hide Console
+You can hide Console by pressing **``CTRL``+``~``**
+![Hide console](http://i.imgur.com/0UB7Rot.png)
