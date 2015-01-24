@@ -1,7 +1,7 @@
 Starting with version 0.5, Haxe Studio will be distributed with update/patch mechanism.
 
 - Haxe Studio Platform is the runtime. You need to download this if you don't have the runtime . 
-- Haxe Studio Patch is the software. Download any version you like and follow
+- Haxe Studio Patch is the software. Download any version you like.
 
 ## Haxe Studio Platform (a.k.a runtime)
 
