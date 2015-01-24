@@ -21,3 +21,7 @@ Haxe Studio have 2 types of completion.
 ## 5. Hide Console
 You can hide Console by pressing **``CTRL``+``~``**
 ![Hide console](http://i.imgur.com/0UB7Rot.png)
+
+## 6. Check Error
+Check if your project have error by clicking ``Check Err`` in the ``Compiler (sidebar)``
+![Check Error](http://i.imgur.com/RhB31fE.png)
